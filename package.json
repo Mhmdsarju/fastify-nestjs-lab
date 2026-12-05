@@ -1,0 +1,34 @@
+{
+  "name": "fastify-nestjs-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A hands-on backend engineering lab exploring Fastify and NestJS from fundamentals to advanced architecture.",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [
+    "fastify",
+    "nestjs",
+    "typescript",
+    "nodejs",
+    "backend",
+    "system-design",
+    "monorepo"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.26.0",
+  "type": "module",
+  "devDependencies": {
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2"
+  }
+}
